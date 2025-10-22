@@ -1,0 +1,20 @@
+{
+    "files.associations": {
+        "ui.h": "c",
+        "stdio.h": "c",
+        "layer.h": "c",
+        "player.h": "c",
+        "time.h": "c",
+        "unistd.h": "c",
+        "stdlib.h": "c",
+        "payment.h": "c",
+        "pthread.h": "c",
+        "membership.h": "c",
+        "stat.h": "c",
+        "goods.h": "c",
+        "lvgl.h": "c",
+        "mosquitto.h": "c",
+        "codeverify.h": "c",
+        "types.h": "c"
+    }
+}
